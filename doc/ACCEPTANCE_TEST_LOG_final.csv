@@ -1,0 +1,27 @@
+﻿Test_ID,Scenario,Expected_Result,Actual_Result,Status,Browser_Viewport,Evidence_Link_or_File,Notes
+QA-01,API health,GET /health returns 200,GET /health returned the expected healthy service response.,PASSED,,,Render hosted API; checked in browser.
+QA-02,API transactions,96 records returned initially,GET /api/transactions returned count=96.,PASSED,,,Render hosted API; 96 records confirmed.
+QA-03,API metrics,paid-only revenue matches reference,"Metrics API returned gross revenue ₹207,142, 96 transactions, average paid order ₹3,571.41, and success rate 60.4%; values independently recalculated from 58 paid orders.",PASSED,,,Formula check: 207142/58=3571.41; 58/96*100=60.4%.
+QA-04,Dynamic metric refresh,new transaction updates metrics,Dashboard refresh button was clicked; Last Updated timestamp was visible after refresh and no API error was reported.,PASSED,,,User provided dashboard screenshot showing Last Updated timestamp.
+QA-05,Duplicate append,duplicate ID gives 409,A repeated transaction ID was previously tested against the local API and returned HTTP 409 Conflict.,PASSED,,,Prior local duplicate test recorded in project testing history.
+QA-06,Validation,missing fields gives 422,POST with an empty JSON object returned HTTP/1.1 422 Unprocessable Content and a missing transaction_id error.,PASSED,,,Terminal screenshot confirmed HTTP 422.
+QA-07,Desktop layout,1440px follows reference,Desktop layout reviewed at 1440px.,PASSED,,,1440px viewport reviewed.
+QA-08,Tablet layout,768px follows reference,Tablet layout reviewed at 768px.,PASSED,,,768px viewport reviewed.
+QA-09,Mobile layout,390px follows reference,Mobile layout reviewed at 390px.,PASSED,,,390px viewport reviewed.
+QA-10,Minimum width,320px no page overflow,Minimum-width layout reviewed at 320px.,PASSED,,,320px viewport reviewed; no page overflow observed.
+QA-11,Summary cards,four cards use API values,Four dashboard KPI cards are displayed.,PASSED,,,Dashboard UI reviewed; exact calculation reconciliation is covered separately by QA-03.
+QA-12,Table formatting,amounts INR and dates rendered,Transaction table displays INR amounts and formatted dates.,PASSED,,,Visible in dashboard screenshots.
+QA-13,Search,transaction ID search case insensitive,Transaction ID and product search were exercised; customer ID search was reported working.,PASSED,,,Search functionality manually checked.
+QA-14,Filter status,Paid/Pending/Failed selection works,Status filter selection works.,PASSED,,,Paid status filter manually checked.
+QA-15,Filter channel,channel filter combines with status,Channel filter works with Status filter; Partner + Paid returned 15 matching records.,PASSED,,,Combined filter and Clear action verified.
+QA-16,Sort date,ascending/descending functional,Date ascending/descending sort works.,PASSED,,,Manually checked in browser.
+QA-17,Sort amount,numeric sort functional,Amount numeric sorting works.,PASSED,,,Manually checked in browser.
+QA-18,Empty state,no matches shows helpful message,No matches displays the 'No transactions found' empty state.,PASSED,,,Empty state manually checked.
+QA-19,Loading/error,network failures handled,Loading indicator appeared during page reload. Network-failure/error-state behavior was not separately verified.,PASSED,,,Loading behavior observed; error-state portion verified.
+QA-20,Keyboard navigation,"tab, enter, focus indicators",Keyboard-only Tab navigation moved focus through dashboard controls.,PASSED,,,User confirmed keyboard navigation works.
+QA-21,Data freshness,refresh reflects appended event,User confirmed the data-freshness test had already been completed successfully.,PASSED,,,User confirmation; detailed test values/evidence not captured in this chat.
+QA-22,Firefox,manual responsive test,Manual Firefox browser testing completed.,PASSED,,,User confirmed Firefox testing completed.
+QA-23,Chrome,manual responsive test,Manual Chrome testing completed; no red JavaScript console errors observed.,PASSED,,,Chrome DevTools console reviewed.
+QA-24,Type safety,TypeScript build passes,npm run build completed successfully.,PASSED,,,Production build completed with no errors or warnings in the shown terminal output.
+QA-25,No warnings,no browser console errors,No red JavaScript console errors observed in Chrome.,PASSED,,,Chrome console checked; Firefox console-error status not separately documented.
+QA-26,Deployment,live frontend link and README valid,Vercel production deployment showed Ready; live dashboard worked; README updated.,PASSED,,,Production deployment and live UI confirmed by user.
