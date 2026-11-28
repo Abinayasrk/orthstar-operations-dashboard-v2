@@ -20,16 +20,16 @@ const currency = new Intl.NumberFormat('en-IN', {
 export function TransactionTable({ transactions }: Props) {
   const [search, setSearch] = useState('');
   const [status, setStatus] = useState('All');
-  const [region, setRegion] = useState('All');
+  const [channel, setChannel] = useState('All');
   const [sortKey, setSortKey] = useState<SortKey>('date');
   const [sortDirection, setSortDirection] =
     useState<SortDirection>('desc');
   const [currentPage, setCurrentPage] = useState(1);
 
-  // Get available regions from API data
-  const regions = useMemo(() => {
+  // Get available channels from API data
+  const channels = useMemo(() => {
     return Array.from(
-      new Set(transactions.map((item) => item.region).filter(Boolean))
+      new Set(transactions.map((item) => item.channel).filter(Boolean))
     ).sort();
   }, [transactions]);
 
@@ -48,10 +48,10 @@ export function TransactionTable({ transactions }: Props) {
         const matchesStatus =
           status === 'All' || transaction.status === status;
 
-        const matchesRegion =
-          region === 'All' || transaction.region === region;
+        const matchesChannel =
+          channel === 'All' || transaction.channel === channel;
 
-        return matchesSearch && matchesStatus && matchesRegion;
+        return matchesSearch && matchesStatus && matchesChannel;
       })
       .sort((a, b) => {
         const comparison =
@@ -63,7 +63,7 @@ export function TransactionTable({ transactions }: Props) {
           ? comparison
           : -comparison;
       });
-  }, [transactions, search, status, region, sortKey, sortDirection]);
+  }, [transactions, search, status, channel, sortKey, sortDirection]);
 
   // Pagination
   const totalPages = Math.max(
@@ -72,7 +72,6 @@ export function TransactionTable({ transactions }: Props) {
   );
 
   const safePage = Math.min(currentPage, totalPages);
-
   const startIndex = (safePage - 1) * PAGE_SIZE;
 
   const visibleTransactions = filteredTransactions.slice(
@@ -96,7 +95,7 @@ export function TransactionTable({ transactions }: Props) {
   const clearFilters = () => {
     setSearch('');
     setStatus('All');
-    setRegion('All');
+    setChannel('All');
     setCurrentPage(1);
   };
 
@@ -116,8 +115,6 @@ export function TransactionTable({ transactions }: Props) {
       className={styles.section}
       aria-labelledby="transaction-heading"
     >
-      {/* Heading */}
-
       <div className={styles.heading}>
         <div>
           <h2 id="transaction-heading">Transaction History</h2>
@@ -130,7 +127,6 @@ export function TransactionTable({ transactions }: Props) {
       </div>
 
       {/* Search and Filters */}
-
       <div className={styles.filters}>
         <input
           type="search"
@@ -159,16 +155,16 @@ export function TransactionTable({ transactions }: Props) {
         </select>
 
         <select
-          aria-label="Filter by region"
-          value={region}
+          aria-label="Filter by channel"
+          value={channel}
           onChange={(event) => {
-            setRegion(event.target.value);
+            setChannel(event.target.value);
             setCurrentPage(1);
           }}
         >
-          <option value="All">All Regions</option>
+          <option value="All">All Channels</option>
 
-          {regions.map((item) => (
+          {channels.map((item) => (
             <option key={item} value={item}>
               {item}
             </option>
@@ -185,7 +181,6 @@ export function TransactionTable({ transactions }: Props) {
       </div>
 
       {/* Empty State */}
-
       {filteredTransactions.length === 0 ? (
         <div className={styles.empty} role="status">
           <h3>No transactions found</h3>
@@ -198,14 +193,13 @@ export function TransactionTable({ transactions }: Props) {
       ) : (
         <>
           {/* Transaction Table */}
-
           <div className={styles.tableWrapper}>
             <table className={styles.table}>
               <thead>
                 <tr>
                   <th scope="col">Transaction ID</th>
                   <th scope="col">Product</th>
-                  <th scope="col">Region</th>
+                  <th scope="col">Channel</th>
 
                   <th scope="col">
                     <button
@@ -213,8 +207,11 @@ export function TransactionTable({ transactions }: Props) {
                       onClick={() => handleSort('date')}
                       aria-label={`Sort by date ${sortKey === 'date' ? sortDirection : ''}`}
                     >
-                      Date {sortKey === 'date'
-                        ? sortDirection === 'asc' ? '↑' : '↓'
+                      Date{' '}
+                      {sortKey === 'date'
+                        ? sortDirection === 'asc'
+                          ? '↑'
+                          : '↓'
                         : '↕'}
                     </button>
                   </th>
@@ -225,8 +222,11 @@ export function TransactionTable({ transactions }: Props) {
                       onClick={() => handleSort('amount_inr')}
                       aria-label={`Sort by amount ${sortKey === 'amount_inr' ? sortDirection : ''}`}
                     >
-                      Amount {sortKey === 'amount_inr'
-                        ? sortDirection === 'asc' ? '↑' : '↓'
+                      Amount{' '}
+                      {sortKey === 'amount_inr'
+                        ? sortDirection === 'asc'
+                          ? '↑'
+                          : '↓'
                         : '↕'}
                     </button>
                   </th>
@@ -244,7 +244,7 @@ export function TransactionTable({ transactions }: Props) {
 
                     <td>{transaction.product}</td>
 
-                    <td>{transaction.region}</td>
+                    <td>{transaction.channel}</td>
 
                     <td>{formatDate(transaction.date)}</td>
 
@@ -268,12 +268,14 @@ export function TransactionTable({ transactions }: Props) {
           </div>
 
           {/* Pagination */}
-
           <div className={styles.pagination}>
             <span>
               Showing {startIndex + 1}–
-              {Math.min(startIndex + PAGE_SIZE, filteredTransactions.length)}
-              {' '}of {filteredTransactions.length} transactions
+              {Math.min(
+                startIndex + PAGE_SIZE,
+                filteredTransactions.length
+              )}{' '}
+              of {filteredTransactions.length} transactions
             </span>
 
             <div className={styles.pageButtons}>
