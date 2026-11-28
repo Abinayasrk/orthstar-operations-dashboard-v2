@@ -1,138 +1,225 @@
 # Northstar Operations Dashboard
 
-A responsive operations dashboard built with React, TypeScript and Python to monitor transaction activity, revenue metrics and payment performance.
+A responsive sales operations dashboard built with React, TypeScript, and Vite to monitor transaction activity, revenue performance, and payment status.
 
-## 🔗 Live Links
+## Live Demo
 
 - **Live Dashboard:** https://northstar-operations-dashboard.vercel.app
+- **GitHub Repository:** https://github.com/Abinayasrk/orthstar-operations-dashboard-v2
+- **Frontend Hosting:** Vercel
 - **Backend API:** https://orthstar-operations-dashboard-v2.onrender.com
-- **API Health Check:** https://orthstar-operations-dashboard-v2.onrender.com/health
 
 ## Project Overview
 
-Northstar Operations Dashboard provides a centralized interface for monitoring business transactions and key performance indicators.
+Northstar Operations is a sales monitoring dashboard designed to provide a clear overview of revenue, transaction activity, and payment performance.
 
-## Features
+The dashboard provides KPI summaries, transaction search, filtering, sorting, pagination, and responsive layouts for desktop, tablet, and mobile devices.
 
-- Four KPI cards.
-- Gross revenue monitoring.
-- Transaction count and average paid order value.
-- Payment success rate.
-- Searchable transaction table.
-- Status and region filtering.
-- Date and amount sorting.
-- Pagination.
-- Automatic data refresh.
-- Loading, error and empty states.
-- Responsive desktop, tablet and mobile layouts.
-- REST API integration.
+## Key Features
+
+### 1. Dashboard Overview
+
+Four reusable KPI cards:
+
+- Gross Revenue (INR) – Revenue from paid transactions.
+- Total Transactions – Total transaction count.
+- Average Paid Order Value – Average value of paid orders.
+- Payment Success Rate – Percentage of successful payments.
+
+### 2. Transaction Management
+
+- Transaction ID search.
+- Customer ID search.
+- Product search.
+- Case-insensitive search.
+- Status filtering (Paid, Pending, Failed).
+- Channel filtering (Online, Partner, Reseller, Direct).
+- Combined Status and Channel filtering.
+- Date sorting (Ascending / Descending).
+- Amount sorting (Ascending / Descending).
+- Matching record count.
+- Pagination with 10 records per page.
+- Empty state handling.
+
+### 3. Data Refresh
+
+- Manual data refresh.
+- Automatic data refresh every 10 seconds.
+- Updated timestamp display.
+- API-based data fetching.
+
+### 4. Responsive Design
+
+Designed for screen widths from 320px to 1440px.
+
+- Desktop sidebar navigation.
+- Tablet-friendly layout.
+- Collapsible mobile navigation.
+- Horizontally scrollable transaction table.
+- Responsive KPI cards.
+
+### 5. Accessibility
+
+- Semantic HTML structure.
+- CSS Modules.
+- Visible focus states.
+- Accessible input labels.
+- Keyboard-operable buttons.
+- ARIA sort attributes.
+- Text-based transaction status labels.
 
 ## Technology Stack
 
-**Frontend:** React, TypeScript, Vite, CSS Modules.
+| Layer | Technology |
+|---|---|
+| Frontend | React |
+| Language | TypeScript |
+| Build Tool | Vite |
+| Styling | CSS Modules |
+| Backend | Python |
+| Database | SQLite |
+| API Communication | REST API |
+| Frontend Deployment | Vercel |
+| Backend Hosting | Render |
 
-**Backend:** Python, SQLite, REST API.
+## API Integration
 
-**Deployment:** Vercel, Render.
+The dashboard is designed to communicate with the following API endpoints:
 
-**Version Control:** GitHub.
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/health` | API health status |
+| GET | `/api/metrics` | Dashboard KPI metrics |
+| GET | `/api/transactions` | Transaction records |
+| POST | `/api/transactions` | Append a transaction for local integration testing |
 
-## Project Structure
+The frontend API base URL is configurable through the `VITE_API_BASE_URL` environment variable.
 
-```text
-northstar-operations-dashboard/
-├── DATA/
-│   └── transactions_96.csv
-├── LOCAL_API/
-│   ├── server.py
-│   └── requirements.txt
-├── src/
-│   ├── components/
-│   ├── styles/
-│   ├── App.tsx
-│   ├── api.ts
-│   ├── main.tsx
-│   └── types.ts
-├── index.html
-├── package.json
-├── package-lock.json
-├── tsconfig.json
-└── vite.config.ts
-```
+Default local API URL:
 
-## Local Installation
+`http://127.0.0.1:8765`
 
-### 1. Clone the Repository
+**Note:** The Vercel deployment is the live frontend preview. Local API integration is available for development and testing. Do not assume the hosted backend is connected to the production frontend unless the hosted endpoints have been independently verified.
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+- Python (for local backend setup)
+
+### Frontend Installation
+
+Clone the repository:
 
 ```bash
-git clone <GITHUB_REPOSITORY_URL>
-cd northstar-operations-dashboard-v2
+git clone https://github.com/Abinayasrk/orthstar-operations-dashboard-v2.git
 ```
 
-### 2. Install Dependencies
+Navigate to the frontend directory:
+
+```bash
+cd orthstar-operations-dashboard-v2/REACT_VITE_STARTER
+```
+
+Install dependencies:
 
 ```bash
 npm install
 ```
 
-### 3. Configure API URL
-
-Create `.env.local` in the project root:
-
-```env
-VITE_API_BASE_URL=http://127.0.0.1:8765
-```
-
-### 4. Start Backend
-
-```bash
-pip install -r LOCAL_API/requirements.txt
-python LOCAL_API/server.py
-```
-
-### 5. Start Frontend
+Start the development server:
 
 ```bash
 npm run dev
 ```
 
-### 6. Production Build
+Build for production:
 
 ```bash
 npm run build
 ```
 
-## API Endpoints
+### Environment Configuration
 
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | `/health` | API health check |
-| GET | `/api/metrics` | Dashboard KPI metrics |
-| GET | `/api/transactions` | Retrieve transactions |
-| POST | `/api/transactions` | Add a transaction |
+Create a `.env` file in the frontend project directory:
 
-## Environment Configuration
+```env
+VITE_API_BASE_URL=http://127.0.0.1:8765
+```
 
-The frontend uses:
+Restart the development server after changing environment variables.
 
-`VITE_API_BASE_URL`
+## Testing and Verification
 
-Configure this variable with the appropriate backend API URL.
+The following functionality has been manually checked during development:
+
+- Transaction search by product.
+- Transaction search by transaction ID.
+- Status filtering.
+- Channel filtering.
+- Combined Status and Channel filtering.
+- Clear filters.
+- Date and Amount sorting.
+- Pagination.
+- Empty state display.
+- Automatic refresh.
+- Responsive layouts.
+- Chrome browser testing.
+- Firefox browser testing.
+- Production build.
+
+Production build command:
+
+```bash
+npm run build
+```
+
+Result: Successful production build.
 
 ## Deployment
 
-- Frontend hosted on Vercel.
-- Backend hosted on Render.
-- Source code managed through GitHub.
+The frontend is deployed using Vercel.
 
-## Database Note
+Production URL:
 
-The backend initializes its SQLite database using the supplied transaction CSV file when the database is empty.
+https://northstar-operations-dashboard.vercel.app
 
-Persistent storage or a managed database is recommended for production data retention.
+Latest production deployment status: Ready.
+
+## Project Structure
+
+```text
+REACT_VITE_STARTER/
+│
+├── src/
+│   ├── components/
+│   │   ├── DashboardLayout.tsx
+│   │   ├── DashboardLayout.module.css
+│   │   ├── StatCard.tsx
+│   │   ├── StatCard.module.css
+│   │   ├── TransactionTable.tsx
+│   │   └── TransactionTable.module.css
+│   │
+│   ├── styles/
+│   ├── api.ts
+│   ├── types.ts
+│   └── App.tsx
+│
+├── package.json
+├── vite.config.ts
+└── README.md
+```
 
 ## Project Status
 
-Frontend and backend successfully deployed.
+The responsive dashboard frontend has been implemented and deployed.
 
-Core dashboard functionality and responsive layouts are operational.
+Core transaction search, filtering, sorting, pagination, and responsive functionality have been manually verified.
+
+---
+
+**Northstar Operations Dashboard**
+
+Developed by Abinaya.
