@@ -1,0 +1,44 @@
+NORTHSTAR OPERATIONS DASHBOARD — COMPLETION NOTE
+
+Client: Emily Wilson
+Project: Northstar Operations Dashboard
+Completion date: 28 November 2026
+
+1. GitHub repository
+https://github.com/Abinayasrk/orthstar-operations-dashboard-v2/
+
+2. Live frontend preview
+https://northstar-operations-dashboard.vercel.app
+
+3. Local setup and build instructions
+- Install Node.js (LTS) and Python 3.
+- Open the React project folder in a terminal.
+- Install frontend dependencies: npm install
+- Start the frontend development server: npm run dev
+- Build the frontend: npm run build
+- For local API integration, start the Python API from the project root:
+  python LOCAL_API/server.py
+- The local API runs on http://127.0.0.1:8765.
+- Configure VITE_API_BASE_URL when using a different API base URL.
+
+4. API / preview limitation
+The Vercel URL is the live frontend preview. The Python API is intended for local integration testing and runs locally on port 8765. Do not assume that the hosted Vercel preview is connected to the local API or that the local API is publicly hosted. Local-only API behavior should be verified by running the Python API locally.
+
+5. Build and testing
+- Frontend production build: npm run build (completed successfully).
+- Browser checks were performed in Chrome and Firefox.
+- Responsive checks were performed at desktop, tablet and mobile viewport sizes.
+- Acceptance test results are recorded in QA/ACCEPTANCE_TEST_LOG.csv.
+- Dashboard metrics, transaction search/filter/sort, refresh behavior, keyboard navigation and loading behavior were tested as recorded in the QA log.
+
+6. Known limits
+- The API service is local-only unless separately deployed and configured.
+- No real payments are processed by this dashboard.
+
+7. Deliverables
+- GitHub source repository and README.md.
+- Live Vercel frontend preview.
+- QA acceptance test log.
+- Desktop, tablet and mobile screenshots, including metric refresh evidence.
+
+End of note.
