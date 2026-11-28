@@ -1,0 +1,97 @@
+transaction_id,date,customer_id,product,category,channel,status,amount_inr,payment_method,region
+EW-00001,2026-10-04,C-008,Growth plan,SaaS,Online,Paid,5599,Card,South
+EW-00002,2026-10-07,C-015,Team monthly,SaaS,Partner,Paid,2099,Net Banking,West
+EW-00003,2026-10-10,C-022,Starter annual,SaaS,Online,Pending,2799,UPI,East
+EW-00004,2026-10-13,C-029,API usage pack,Add-ons,Direct,Paid,1599,Card,North
+EW-00005,2026-10-16,C-036,Setup assistance,Services,Partner,Paid,2099,Net Banking,South
+EW-00006,2026-10-19,C-043,Enterprise seat,SaaS,Direct,Pending,9199,UPI,West
+EW-00007,2026-10-22,C-007,Support pack,Services,Online,Paid,3799,Card,East
+EW-00008,2026-10-25,C-014,Analytics add-on,Add-ons,Reseller,Paid,1299,Net Banking,North
+EW-00009,2026-10-28,C-021,Growth plan,SaaS,Online,Pending,5599,UPI,South
+EW-00010,2026-10-31,C-028,Team monthly,SaaS,Partner,Paid,2099,Card,West
+EW-00011,2026-11-03,C-035,Starter annual,SaaS,Online,Failed,2799,Net Banking,East
+EW-00012,2026-11-06,C-042,API usage pack,Add-ons,Direct,Pending,1599,UPI,North
+EW-00013,2026-11-09,C-006,Setup assistance,Services,Partner,Paid,2099,Card,South
+EW-00014,2026-11-12,C-013,Enterprise seat,SaaS,Direct,Paid,9199,Net Banking,West
+EW-00015,2026-11-15,C-020,Support pack,Services,Online,Pending,3799,UPI,East
+EW-00016,2026-11-18,C-027,Analytics add-on,Add-ons,Reseller,Paid,1299,Card,North
+EW-00017,2026-11-21,C-034,Growth plan,SaaS,Online,Paid,5599,Net Banking,South
+EW-00018,2026-11-24,C-041,Team monthly,SaaS,Partner,Pending,2099,UPI,West
+EW-00019,2026-10-02,C-005,Starter annual,SaaS,Online,Paid,2799,Card,East
+EW-00020,2026-10-05,C-012,API usage pack,Add-ons,Direct,Paid,1599,Net Banking,North
+EW-00021,2026-10-08,C-019,Setup assistance,Services,Partner,Pending,2099,UPI,South
+EW-00022,2026-10-11,C-026,Enterprise seat,SaaS,Direct,Failed,9199,Card,West
+EW-00023,2026-10-14,C-033,Support pack,Services,Online,Paid,3799,Net Banking,East
+EW-00024,2026-10-17,C-040,Analytics add-on,Add-ons,Reseller,Pending,1299,UPI,North
+EW-00025,2026-10-20,C-004,Growth plan,SaaS,Online,Paid,5599,Card,South
+EW-00026,2026-10-23,C-011,Team monthly,SaaS,Partner,Paid,2099,Net Banking,West
+EW-00027,2026-10-26,C-018,Starter annual,SaaS,Online,Pending,2799,UPI,East
+EW-00028,2026-10-29,C-025,API usage pack,Add-ons,Direct,Paid,1599,Card,North
+EW-00029,2026-11-01,C-032,Setup assistance,Services,Partner,Paid,2099,Net Banking,South
+EW-00030,2026-11-04,C-039,Enterprise seat,SaaS,Direct,Pending,9199,UPI,West
+EW-00031,2026-11-07,C-003,Support pack,Services,Online,Paid,3799,Card,East
+EW-00032,2026-11-10,C-010,Analytics add-on,Add-ons,Reseller,Paid,1299,Net Banking,North
+EW-00033,2026-11-13,C-017,Growth plan,SaaS,Online,Failed,5599,UPI,South
+EW-00034,2026-11-16,C-024,Team monthly,SaaS,Partner,Paid,2099,Card,West
+EW-00035,2026-11-19,C-031,Starter annual,SaaS,Online,Paid,2799,Net Banking,East
+EW-00036,2026-11-22,C-038,API usage pack,Add-ons,Direct,Pending,1599,UPI,North
+EW-00037,2026-11-25,C-002,Setup assistance,Services,Partner,Paid,2099,Card,South
+EW-00038,2026-10-03,C-009,Enterprise seat,SaaS,Direct,Paid,9199,Net Banking,West
+EW-00039,2026-10-06,C-016,Support pack,Services,Online,Pending,3799,UPI,East
+EW-00040,2026-10-09,C-023,Analytics add-on,Add-ons,Reseller,Paid,1299,Card,North
+EW-00041,2026-10-12,C-030,Growth plan,SaaS,Online,Paid,5599,Net Banking,South
+EW-00042,2026-10-15,C-037,Team monthly,SaaS,Partner,Pending,2099,UPI,West
+EW-00043,2026-10-18,C-001,Starter annual,SaaS,Online,Paid,2799,Card,East
+EW-00044,2026-10-21,C-008,API usage pack,Add-ons,Direct,Failed,1599,Net Banking,North
+EW-00045,2026-10-24,C-015,Setup assistance,Services,Partner,Pending,2099,UPI,South
+EW-00046,2026-10-27,C-022,Enterprise seat,SaaS,Direct,Paid,9199,Card,West
+EW-00047,2026-10-30,C-029,Support pack,Services,Online,Paid,3799,Net Banking,East
+EW-00048,2026-11-02,C-036,Analytics add-on,Add-ons,Reseller,Pending,1299,UPI,North
+EW-00049,2026-11-05,C-043,Growth plan,SaaS,Online,Paid,5599,Card,South
+EW-00050,2026-11-08,C-007,Team monthly,SaaS,Partner,Paid,2099,Net Banking,West
+EW-00051,2026-11-11,C-014,Starter annual,SaaS,Online,Pending,2799,UPI,East
+EW-00052,2026-11-14,C-021,API usage pack,Add-ons,Direct,Paid,1599,Card,North
+EW-00053,2026-11-17,C-028,Setup assistance,Services,Partner,Paid,2099,Net Banking,South
+EW-00054,2026-11-20,C-035,Enterprise seat,SaaS,Direct,Pending,9199,UPI,West
+EW-00055,2026-11-23,C-042,Support pack,Services,Online,Failed,3799,Card,East
+EW-00056,2026-10-01,C-006,Analytics add-on,Add-ons,Reseller,Paid,1299,Net Banking,North
+EW-00057,2026-10-04,C-013,Growth plan,SaaS,Online,Pending,5599,UPI,South
+EW-00058,2026-10-07,C-020,Team monthly,SaaS,Partner,Paid,2099,Card,West
+EW-00059,2026-10-10,C-027,Starter annual,SaaS,Online,Paid,2799,Net Banking,East
+EW-00060,2026-10-13,C-034,API usage pack,Add-ons,Direct,Pending,1599,UPI,North
+EW-00061,2026-10-16,C-041,Setup assistance,Services,Partner,Paid,2099,Card,South
+EW-00062,2026-10-19,C-005,Enterprise seat,SaaS,Direct,Paid,9199,Net Banking,West
+EW-00063,2026-10-22,C-012,Support pack,Services,Online,Pending,3799,UPI,East
+EW-00064,2026-10-25,C-019,Analytics add-on,Add-ons,Reseller,Paid,1299,Card,North
+EW-00065,2026-10-28,C-026,Growth plan,SaaS,Online,Paid,5599,Net Banking,South
+EW-00066,2026-10-31,C-033,Team monthly,SaaS,Partner,Failed,2099,UPI,West
+EW-00067,2026-11-03,C-040,Starter annual,SaaS,Online,Paid,2799,Card,East
+EW-00068,2026-11-06,C-004,API usage pack,Add-ons,Direct,Paid,1599,Net Banking,North
+EW-00069,2026-11-09,C-011,Setup assistance,Services,Partner,Pending,2099,UPI,South
+EW-00070,2026-11-12,C-018,Enterprise seat,SaaS,Direct,Paid,9199,Card,West
+EW-00071,2026-11-15,C-025,Support pack,Services,Online,Paid,3799,Net Banking,East
+EW-00072,2026-11-18,C-032,Analytics add-on,Add-ons,Reseller,Pending,1299,UPI,North
+EW-00073,2026-11-21,C-039,Growth plan,SaaS,Online,Paid,5599,Card,South
+EW-00074,2026-11-24,C-003,Team monthly,SaaS,Partner,Paid,2099,Net Banking,West
+EW-00075,2026-10-02,C-010,Starter annual,SaaS,Online,Pending,2799,UPI,East
+EW-00076,2026-10-05,C-017,API usage pack,Add-ons,Direct,Paid,1599,Card,North
+EW-00077,2026-10-08,C-024,Setup assistance,Services,Partner,Failed,2099,Net Banking,South
+EW-00078,2026-10-11,C-031,Enterprise seat,SaaS,Direct,Pending,9199,UPI,West
+EW-00079,2026-10-14,C-038,Support pack,Services,Online,Paid,3799,Card,East
+EW-00080,2026-10-17,C-002,Analytics add-on,Add-ons,Reseller,Paid,1299,Net Banking,North
+EW-00081,2026-10-20,C-009,Growth plan,SaaS,Online,Pending,5599,UPI,South
+EW-00082,2026-10-23,C-016,Team monthly,SaaS,Partner,Paid,2099,Card,West
+EW-00083,2026-10-26,C-023,Starter annual,SaaS,Online,Paid,2799,Net Banking,East
+EW-00084,2026-10-29,C-030,API usage pack,Add-ons,Direct,Pending,1599,UPI,North
+EW-00085,2026-11-01,C-037,Setup assistance,Services,Partner,Paid,2099,Card,South
+EW-00086,2026-11-04,C-001,Enterprise seat,SaaS,Direct,Paid,9199,Net Banking,West
+EW-00087,2026-11-07,C-008,Support pack,Services,Online,Pending,3799,UPI,East
+EW-00088,2026-11-10,C-015,Analytics add-on,Add-ons,Reseller,Failed,1299,Card,North
+EW-00089,2026-11-13,C-022,Growth plan,SaaS,Online,Paid,5599,Net Banking,South
+EW-00090,2026-11-16,C-029,Team monthly,SaaS,Partner,Pending,2099,UPI,West
+EW-00091,2026-11-19,C-036,Starter annual,SaaS,Online,Paid,2799,Card,East
+EW-00092,2026-11-22,C-043,API usage pack,Add-ons,Direct,Paid,1599,Net Banking,North
+EW-00093,2026-11-25,C-007,Setup assistance,Services,Partner,Pending,2099,UPI,South
+EW-00094,2026-10-03,C-014,Enterprise seat,SaaS,Direct,Paid,9199,Card,West
+EW-00095,2026-10-06,C-021,Support pack,Services,Online,Paid,3799,Net Banking,East
+EW-00096,2026-10-09,C-028,Analytics add-on,Add-ons,Reseller,Pending,1299,UPI,North
