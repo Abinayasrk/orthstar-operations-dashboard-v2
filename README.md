@@ -2,9 +2,11 @@
 
 A responsive operations dashboard built with React, TypeScript and Python to monitor transaction activity, revenue metrics and payment performance.
 
-## Live Demo
+## 🔗 Live Links
 
-Northstar Operations Dashboard — deployed on Vercel.
+- **Live Dashboard:** https://northstar-operations-dashboard.vercel.app
+- **Backend API:** https://orthstar-operations-dashboard-v2.onrender.com
+- **API Health Check:** https://orthstar-operations-dashboard-v2.onrender.com/health
 
 ## Project Overview
 
@@ -12,7 +14,7 @@ Northstar Operations Dashboard provides a centralized interface for monitoring b
 
 ## Features
 
-- Four live KPI cards.
+- Four KPI cards.
 - Gross revenue monitoring.
 - Transaction count and average paid order value.
 - Payment success rate.
@@ -27,34 +29,23 @@ Northstar Operations Dashboard provides a centralized interface for monitoring b
 
 ## Technology Stack
 
-### Frontend
-- React
-- TypeScript
-- Vite
-- CSS Modules
+**Frontend:** React, TypeScript, Vite, CSS Modules.
 
-### Backend
-- Python
-- SQLite
-- REST API
+**Backend:** Python, SQLite, REST API.
 
-### Deployment
-- Vercel — Frontend
-- Render — Backend API
-- GitHub — Source control
+**Deployment:** Vercel, Render.
+
+**Version Control:** GitHub.
 
 ## Project Structure
 
 ```text
 northstar-operations-dashboard/
-│
 ├── DATA/
 │   └── transactions_96.csv
-│
 ├── LOCAL_API/
 │   ├── server.py
 │   └── requirements.txt
-│
 ├── src/
 │   ├── components/
 │   ├── styles/
@@ -62,7 +53,6 @@ northstar-operations-dashboard/
 │   ├── api.ts
 │   ├── main.tsx
 │   └── types.ts
-│
 ├── index.html
 ├── package.json
 ├── package-lock.json
@@ -79,7 +69,7 @@ git clone <GITHUB_REPOSITORY_URL>
 cd northstar-operations-dashboard-v2
 ```
 
-### 2. Install Frontend Dependencies
+### 2. Install Dependencies
 
 ```bash
 npm install
@@ -87,22 +77,20 @@ npm install
 
 ### 3. Configure API URL
 
-Create a `.env.local` file in the project root:
+Create `.env.local` in the project root:
 
 ```env
 VITE_API_BASE_URL=http://127.0.0.1:8765
 ```
 
-### 4. Start the Backend
+### 4. Start Backend
 
 ```bash
 pip install -r LOCAL_API/requirements.txt
 python LOCAL_API/server.py
 ```
 
-### 5. Start the Frontend
-
-Open another terminal:
+### 5. Start Frontend
 
 ```bash
 npm run dev
@@ -125,25 +113,26 @@ npm run build
 
 ## Environment Configuration
 
-The frontend uses the following environment variable:
+The frontend uses:
 
 `VITE_API_BASE_URL`
 
-Set this variable to the appropriate backend API URL for local or production environments.
+Configure this variable with the appropriate backend API URL.
 
 ## Deployment
 
-- Frontend: Vercel
-- Backend: Render
+- Frontend hosted on Vercel.
+- Backend hosted on Render.
+- Source code managed through GitHub.
 
 ## Database Note
 
 The backend initializes its SQLite database using the supplied transaction CSV file when the database is empty.
 
-For persistent production data, configure persistent storage or a managed database.
+Persistent storage or a managed database is recommended for production data retention.
 
 ## Project Status
 
-Frontend and backend deployed successfully.
+Frontend and backend successfully deployed.
 
-Core dashboard features and responsive layouts are operational.
+Core dashboard functionality and responsive layouts are operational.
