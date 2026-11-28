@@ -1,3 +1,4 @@
+
 import { useMemo, useState } from 'react';
 import type { Transaction } from '../types';
 import styles from './TransactionTable.module.css';
@@ -115,6 +116,7 @@ export function TransactionTable({ transactions }: Props) {
       className={styles.section}
       aria-labelledby="transaction-heading"
     >
+      {/* Heading */}
       <div className={styles.heading}>
         <div>
           <h2 id="transaction-heading">Transaction History</h2>
@@ -201,11 +203,22 @@ export function TransactionTable({ transactions }: Props) {
                   <th scope="col">Product</th>
                   <th scope="col">Channel</th>
 
-                  <th scope="col">
+                  <th
+                    scope="col"
+                    aria-sort={
+                      sortKey === 'date'
+                        ? sortDirection === 'asc'
+                          ? 'ascending'
+                          : 'descending'
+                        : 'none'
+                    }
+                  >
                     <button
                       type="button"
                       onClick={() => handleSort('date')}
-                      aria-label={`Sort by date ${sortKey === 'date' ? sortDirection : ''}`}
+                      aria-label={`Sort by date ${
+                        sortKey === 'date' ? sortDirection : ''
+                      }`}
                     >
                       Date{' '}
                       {sortKey === 'date'
@@ -216,11 +229,22 @@ export function TransactionTable({ transactions }: Props) {
                     </button>
                   </th>
 
-                  <th scope="col">
+                  <th
+                    scope="col"
+                    aria-sort={
+                      sortKey === 'amount_inr'
+                        ? sortDirection === 'asc'
+                          ? 'ascending'
+                          : 'descending'
+                        : 'none'
+                    }
+                  >
                     <button
                       type="button"
                       onClick={() => handleSort('amount_inr')}
-                      aria-label={`Sort by amount ${sortKey === 'amount_inr' ? sortDirection : ''}`}
+                      aria-label={`Sort by amount ${
+                        sortKey === 'amount_inr' ? sortDirection : ''
+                      }`}
                     >
                       Amount{' '}
                       {sortKey === 'amount_inr'
